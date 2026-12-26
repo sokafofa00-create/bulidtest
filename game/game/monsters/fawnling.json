@@ -1,0 +1,52 @@
+{
+	"index": 58,
+	"name": "Fawnling",
+	"collector_tag": "120",
+	"skins": [
+		{
+			"name": "Fawnling",
+			"sku": 12192,
+			"sprite": "match3battle/monsters/fawnling/fawnling_static.webp",
+			"spine_bundle": [
+				"match3battle/monsters/fawnling/spine/fawnling.webp",
+				"~/images/monsters/fawnling/spine/fawnling.json",
+				"~/images/monsters/fawnling/spine/fawnling.atlas"
+			],
+			"popup_sprite": "match3battle/monsters/fawnling/fawnling_popup.webp",
+			"hex_sprite": "match3battle/monsters/fawnling/fawnling_hex.webp",
+			"selection_status": "Selectable",
+			"label": "New",
+			"premium": true,
+			"type": "Base"
+		}
+	],
+	"mana": 4,
+	"evolutions": [
+		"Frosthart"
+	],           
+	"tile_type": "Blue",
+	"tags": ["bushytail"],
+	"skill_name": "Snowfall",
+	"skill_note": "Snowfall",
+	"powers": [
+		{
+			"event": "Max Mana",
+			"seat": "Self",
+			"monster": "Self",
+			"effects": [
+				{
+					"name": "Attack",
+					"seat": "Opponent",
+					"damage": 5
+				},
+				{
+					"name": "Add Monster Status",
+					"seat": "Self",
+					"monster": "Self",
+					"status": "Snowfall",
+					"charges": 1
+				}
+			]
+		}
+	]
+}

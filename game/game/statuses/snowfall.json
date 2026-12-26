@@ -1,0 +1,62 @@
+{
+	"name": "Snowfall",
+	"icon_sprite": "~/images/statuses/snowfall.webp",
+	"max_charges": 3,
+	"powers": [
+		{
+			"event": "Turn Start",
+			"seat": "Self",
+			"monster": "Self",
+			"effects": [
+                {   
+					"name": "Get Random Tiles",
+					"w": 1,
+					"h": 1,
+					"amount": "2",
+					"exclude": [
+						"Blue",
+                        "Bomb"
+					],
+					"output": "tiles"
+				},
+				{
+					"name": "Convert Tiles",
+					"tiles": "$tiles",
+					"type": "Blue"
+				},
+				{
+					"name": "Update Monster Status",
+					"seat": "Self",
+					"monster": "Self",
+					"status": "Snowfall",
+					"change": -1
+				},
+				{
+					"name": "Get Monster Status Charges",
+					"seat": "Self",
+					"monster": "Self",
+					"status": "Snowfall",
+					"output": "charges"
+				},
+				{
+					"name": "Is Equal To",
+					"a": "$charges",
+					"b": 0,
+					"output": "is_zero"
+				},
+				{
+					"name": "If",
+					"case": "$is_zero",
+					"effects": [
+						{
+							"name": "Remove Monster Status",
+							"seat": "Self",
+							"monster": "Self",
+							"status": "Snowfall"
+						}
+					]
+				}
+			]
+		}
+	]
+}

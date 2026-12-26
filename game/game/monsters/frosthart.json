@@ -1,0 +1,43 @@
+{	
+	"name": "Frosthart",
+	"collector_tag": "121",
+	"skins": [
+		{
+			"name": "Frosthart",
+			"sku": 12192,
+			"sprite": "match3battle/monsters/frosthart/frosthart_static.webp",
+			"spine_bundle": [
+				"match3battle/monsters/frosthart/spine/frosthart.webp",
+				"~/images/monsters/frosthart/spine/frosthart.json",
+				"~/images/monsters/frosthart/spine/frosthart.atlas"
+			],
+			"scale": 0.95,
+			"shadow_offset": { "y": -0.090 }
+		}
+	],
+	"mana": 4,
+	"tile_type": "Blue",
+	"skill_name": "Snowfall+",
+	"skill_note": "Snowfall+",
+	"powers": [
+		{
+			"event": "Max Mana",
+			"seat": "Self",
+			"monster": "Self",
+			"effects": [
+				{
+					"name": "Attack",
+					"seat": "Opponent",
+					"damage": 15
+				},
+				{
+					"name": "Add Monster Status",
+					"seat": "Self",
+					"monster": "Self",
+					"status": "Snowfall",
+					"charges": 2
+				}
+			]
+		}
+	]
+}
